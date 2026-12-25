@@ -1,0 +1,10 @@
+# NOVA Launcher
+
+A custom Android Minecraft Java Launcher.
+
+Features:
+- Custom dark purple UI
+- MobileGlues renderer support
+- Minecraft version manager
+- Mod downloader and importer
+- Dimensity 700 optimization
